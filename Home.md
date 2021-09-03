@@ -36,7 +36,7 @@ p {
 </body> 
 <body> 
 
-<h3 style="text-align:center;">ATEEZ</h3> 
+<h2 style="text-align:center;">ATEEZ</h2> 
 <p style="text-align:center;">They are also a kpop group aiming high. Debuted on October, 24 2018<br>They consist of 8 members including Yeosang, Wooyoung, San, Jongho, Yunho, Mingi, Hongjoong, Seonghwa. Their fans are called Atiny. They are already internationally popular. Considering that they were formed by a small company (like BTS) called KQ entertainment they have become very popular in a short time compared to other groups as they have already managed to perform in big award shows such as MAMA. They recently participated in a show called Kingdom where they placed 2nd.</p> 
 
 <h2 style="text-align:center;">The members</h2> 
